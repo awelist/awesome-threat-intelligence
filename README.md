@@ -82,6 +82,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [AbuseIPDB API](https://www.abuseipdb.com/) – Report and analyze abusive IP addresses.
 - [OTX API](https://otx.alienvault.com/api) – Access AlienVault's Open Threat Exchange data.
 - [OFAC Sanctioned Crypto Addresses](https://xmrlist.com/tools/aml-check/sanctioned) – OFAC SDN crypto addresses grouped by blockchain and synced daily, with a free address risk check.
+- [CISA KEV Edit History](https://yaminbinyoosuf.github.io/official-records-sample/changes/) – Edits to existing CISA Known Exploited Vulnerabilities entries from January 2025 to December 2026, with the value before and after and links to both source versions, as CSV.
 
 ## Communities & Sharing
 
